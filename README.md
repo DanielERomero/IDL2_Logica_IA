@@ -1,0 +1,1 @@
+# IDL2_Logica_IA
